@@ -1,0 +1,20 @@
+# N-Queens Intelligent Agent — Requirements
+#
+# This project uses ONLY the Python standard library.
+# No third-party packages are required.
+#
+# Standard library modules used:
+#   - tkinter   (GUI; ships with Python on Windows/Mac)
+#   - threading (background solver thread)
+#   - queue    (thread-safe event passing)
+#   - time     (timing + animation delays)
+#
+# Python version: 3.8 or newer recommended.
+#
+# Linux users: tkinter may need a separate system package:
+#     sudo apt install python3-tk          # Debian / Ubuntu
+#     sudo dnf install python3-tkinter     # Fedora
+#     sudo pacman -S tk                    # Arch
+#
+# To run:
+#     python n_queens_agent.py
